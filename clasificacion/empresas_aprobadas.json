@@ -835,6 +835,12 @@
   "en_universo": false
  },
  {
+  "nombre": "CrowdStrike",
+  "ticker": "NASDAQ:CRWD",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "Crédit Agricole",
   "ticker": "EURONEXT:ACA",
   "sector": "Banca",
@@ -1468,6 +1474,12 @@
   "nombre": "Hugo Boss",
   "ticker": "XETR:BOSS",
   "sector": "Lujo, moda y cosmética",
+  "en_universo": false
+ },
+ {
+  "nombre": "Humana",
+  "ticker": "NYSE:HUM",
+  "sector": "Salud y farmacia",
   "en_universo": false
  },
  {
@@ -2471,6 +2483,12 @@
   "en_universo": false
  },
  {
+  "nombre": "South Bow",
+  "ticker": "NYSE:SOBO",
+  "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
   "nombre": "Southern Company",
   "ticker": "NYSE:SO",
   "sector": "Eléctricas, renovables y redes",
@@ -2750,6 +2768,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Union Pacific",
+  "ticker": "NYSE:UNP",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Uniper",
   "ticker": "XETR:UN0",
   "sector": "Eléctricas, renovables y redes",
@@ -2920,6 +2944,12 @@
  {
   "nombre": "Zeta Global",
   "ticker": "NYSE:ZETA",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Zscaler",
+  "ticker": "NASDAQ:ZS",
   "sector": "Tecnología",
   "en_universo": false
  }

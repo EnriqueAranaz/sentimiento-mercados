@@ -400,7 +400,8 @@ Estos ejemplos de secciones anteriores ya no se aplican tal como están escritos
 ## 14. v3.9 Empresas descartadas (prevalece sobre todo lo anterior)
 
 Las empresas de `docs/empresas_descartadas.md` son cotizadas que se decidió no dar de alta: microcotizadas, bancos
-regionales de EE. UU. y pequeñas de menos de ~4.000 M. Léelo antes de clasificar.
+regionales de EE. UU. y pequeñas de menos de ~4.000 M (desde el 22/11/2026, de menos de **~5.000 M**: solo se
+aprueban las grandes). Al proponer, el grupo «límite» es 4.000–5.000 M. Léelo antes de clasificar.
 - Si la noticia **solo** trata de una empresa descartada: no relevante, motivo **Fuera de alcance (Latam, India…)**.
   - *Woodlands Financial Services Company (WDFN) declara un dividendo trimestral de $0.34* → No relevante · **Fuera de alcance (Latam, India…)**
   - *SES (SES) amplía hasta 2040 su acuerdo de capacidad con CANAL+* → No relevante · **Fuera de alcance (Latam, India…)** (las dos están descartadas)

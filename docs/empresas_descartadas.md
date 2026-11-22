@@ -8,7 +8,7 @@ agente clasificador según la sección 14 de `docs/criterios_clasificacion.md` (
 - No se vuelven a proponer en `empresas_nuevas`.
 
 Criterios generales de alta y descarte:
-- **Se dan de alta** las grandes y medianas de EE. UU. y Europa, y **todas las españolas del Mercado Continuo**,
+- **Se dan de alta** las grandes de EE. UU. y Europa (desde el 22/11/2026, **mínimo ~5.000 M**; antes ~4.000 M), y **todas las españolas del Mercado Continuo**,
   aunque sean pequeñas, salvo las microcotizadas (20/11/2026).
 - **Se descartan** las microcotizadas (también las del Continuo) y las pequeñas extranjeras, los bancos regionales de EE. UU., las españolas de
   **BME Growth** o **Euronext Growth** (mercados de crecimiento) y las que no cotizan.
@@ -327,3 +327,34 @@ Criterios generales de alta y descarte:
 | Mechanics Bancorp | NASDAQ:MCHB | banco regional de EE. UU. | 20/11/2026 |
 | Everforth | NYSE:EFOR | sin verificar (empresa y tamaño desconocidos) | 20/11/2026 |
 | Holaluz | BME:HLZ | BME Growth | 20/11/2026 |
+| Enphase Energy | NASDAQ:ENPH | en el límite (~4.000 M) | 22/11/2026 |
+| Upstart | NASDAQ:UPST | en el límite (~4.000 M) | 22/11/2026 |
+| Vallourec | EURONEXT:VK | en el límite (~4.000 M) | 22/11/2026 |
+| Fermi | NASDAQ:FRMI | pequeña de menos de ~4.000 M | 22/11/2026 |
+| NMI Holdings | NASDAQ:NMIH | pequeña de menos de ~4.000 M | 22/11/2026 |
+| LifeStance Health | NASDAQ:LFST | pequeña de menos de ~4.000 M | 22/11/2026 |
+| Buckle | NYSE:BKE | pequeña de menos de ~4.000 M | 22/11/2026 |
+| STAAR Surgical | NASDAQ:STAA | pequeña de menos de ~4.000 M | 22/11/2026 |
+| Ichor Holdings | NASDAQ:ICHR | pequeña de menos de ~4.000 M | 22/11/2026 |
+| Yesway | NASDAQ:YSWY | pequeña de menos de ~4.000 M | 22/11/2026 |
+| SELLAS Life Sciences | NASDAQ:SLS | microcotizada | 22/11/2026 |
+| 4D Molecular Therapeutics | NASDAQ:FDMT | microcotizada | 22/11/2026 |
+| Alto Neuroscience | NYSE:ANRO | microcotizada | 22/11/2026 |
+| MeiraGTx | NASDAQ:MGTX | microcotizada | 22/11/2026 |
+| ProQR Therapeutics | NASDAQ:PRQR | microcotizada | 22/11/2026 |
+| Rocket Pharmaceuticals | NASDAQ:RCKT | microcotizada | 22/11/2026 |
+| SKYX Platforms | NASDAQ:SKYX | microcotizada | 22/11/2026 |
+| Vox Royalty | NASDAQ:VOXR | microcotizada | 22/11/2026 |
+| Theriva Biologics | AMEX:TOVX | microcotizada | 22/11/2026 |
+| Acrivon Therapeutics | NASDAQ:ACRV | microcotizada | 22/11/2026 |
+| C4 Therapeutics | NASDAQ:CCCC | microcotizada | 22/11/2026 |
+| Enanta Pharmaceuticals | NASDAQ:ENTA | microcotizada | 22/11/2026 |
+| Lexeo Therapeutics | NASDAQ:LXEO | microcotizada | 22/11/2026 |
+| Maritime Launch Services | NEO:MAXQ | microcotizada | 22/11/2026 |
+| Honda | TSE:7267 | fuera de alcance (Asia) | 22/11/2026 |
+| SoftBank Group | TSE:9984 | fuera de alcance (Asia) | 22/11/2026 |
+| Jinxin Technology | NASDAQ:NAMI | fuera de alcance (Asia) | 22/11/2026 |
+| GDS Holdings | NASDAQ:GDS | fuera de alcance (Asia) | 22/11/2026 |
+| WeRide | NASDAQ:WRD | fuera de alcance (Asia) | 22/11/2026 |
+| XPeng | NYSE:XPEV | fuera de alcance (Asia) | 22/11/2026 |
+| BitGo | NYSE:BTGO | cripto | 22/11/2026 |
