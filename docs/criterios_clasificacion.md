@@ -351,6 +351,10 @@ Titulares que solo cuentan un movimiento o un nivel de precio, sin una causa con
 - Solo el movimiento o el nivel: "El Ibex intenta resistir cerca de los 19.000 puntos", "Wall Street cierra en baja para terminar complicada semana", "El petróleo se repliega tras tocar máximos de mayo", "El Dow y el S&P 500 caen, mientras que el sector tecnológico se estabiliza".
 - Causas genéricas: cautela, incertidumbre, nervios, recogida de beneficios, "semana complicada", "jornada de volatilidad".
 - Precio explicado por el precio del mismo objeto o de sus componentes: "arrastrado por la banca", "las ventas de tecnológicas provocan…", "las tecnológicas moderan su caída".
+  - Vale también con el sector de la IA (24/11/2026): *Wall Street se desploma por ola de ventas en la IA…*, *Caídas
+    en las bolsas de Asia ante el desplome de las acciones tecnológicas* → **Precio sin causa** (ni el índice ni el
+    sector se anotan). Sí es causa una narrativa que no es precio (*La resaca de la IA arrastra al IBEX 35…* → Ibex
+    **-2**) o un hecho concreto (*el regreso del CEO de Nvidia impulsa al sector tecnológico*).
 - Récords, rankings e hitos de precio: "Inditex arrebata el trono a Santander como mayor valor del Ibex", "El mejor día del año para el S&P 500".
 - Acompañamiento sin relación causal: "El Ibex abre con un alza del 0,4%… con el petróleo a más de 114 dólares".
 

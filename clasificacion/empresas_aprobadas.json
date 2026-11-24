@@ -108,6 +108,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Agilent Technologies",
+  "ticker": "NYSE:A",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Agnico Eagle Mines",
   "ticker": "TSX:AEM",
   "sector": "Materiales, química y minería",
@@ -511,6 +517,12 @@
   "en_universo": false
  },
  {
+  "nombre": "BJ's Wholesale Club",
+  "ticker": "NYSE:BJ",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Block",
   "ticker": "NYSE:XYZ",
   "sector": "Seguros y servicios financieros",
@@ -550,6 +562,12 @@
   "nombre": "BT Group",
   "ticker": "LSE:BT.A",
   "sector": "Telecomunicaciones",
+  "en_universo": false
+ },
+ {
+  "nombre": "Bunge",
+  "ticker": "NYSE:BG",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {
@@ -787,6 +805,12 @@
   "en_universo": false
  },
  {
+  "nombre": "ConocoPhillips",
+  "ticker": "NYSE:COP",
+  "sector": "Petróleo y gas",
+  "en_universo": true
+ },
+ {
   "nombre": "Consolidated Edison",
   "ticker": "NYSE:ED",
   "sector": "Eléctricas, renovables y redes",
@@ -949,6 +973,12 @@
   "en_universo": false
  },
  {
+  "nombre": "DraftKings",
+  "ticker": "NASDAQ:DKNG",
+  "sector": "Medios y entretenimiento",
+  "en_universo": false
+ },
+ {
   "nombre": "DTE Energy",
   "ticker": "NYSE:DTE",
   "sector": "Eléctricas, renovables y redes",
@@ -1069,6 +1099,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Erste Group",
+  "ticker": "WBAG:EBS",
+  "sector": "Banca",
+  "en_universo": false
+ },
+ {
   "nombre": "Essential Properties Realty Trust",
   "ticker": "NYSE:EPRT",
   "sector": "Inmobiliario",
@@ -1101,6 +1137,12 @@
  {
   "nombre": "Euronext",
   "ticker": "EURONEXT:ENX",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Evercore",
+  "ticker": "NYSE:EVR",
   "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
@@ -1651,6 +1693,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Jefferies Financial Group",
+  "ticker": "NYSE:JEF",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Johnson Controls",
   "ticker": "NYSE:JCI",
   "sector": "Industria, defensa y aeroespacial",
@@ -1678,6 +1726,12 @@
   "nombre": "Kimco Realty",
   "ticker": "NYSE:KIM",
   "sector": "Inmobiliario",
+  "en_universo": false
+ },
+ {
+  "nombre": "Kinder Morgan",
+  "ticker": "NYSE:KMI",
+  "sector": "Petróleo y gas",
   "en_universo": false
  },
  {
@@ -1735,6 +1789,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Legend Biotech",
+  "ticker": "NASDAQ:LEGN",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Legrand",
   "ticker": "EURONEXT:LR",
   "sector": "Industria, defensa y aeroespacial",
@@ -1768,6 +1828,12 @@
   "nombre": "Life360",
   "ticker": "NASDAQ:LIF",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Lincoln National",
+  "ticker": "NYSE:LNC",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -2129,6 +2195,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Oklo",
+  "ticker": "NYSE:OKLO",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
   "nombre": "On Holding",
   "ticker": "NYSE:ONON",
   "sector": "Lujo, moda y cosmética",
@@ -2162,6 +2234,12 @@
   "nombre": "Paychex",
   "ticker": "NASDAQ:PAYX",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "PayPal",
+  "ticker": "NASDAQ:PYPL",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -2231,6 +2309,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Principal Financial Group",
+  "ticker": "NASDAQ:PFG",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Prisa",
   "ticker": "BME:PRS",
   "sector": "Medios y entretenimiento",
@@ -2258,6 +2342,12 @@
   "nombre": "Prosegur Cash",
   "ticker": "BME:CASH",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Prudential Financial",
+  "ticker": "NYSE:PRU",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -2441,6 +2531,12 @@
   "en_universo": false
  },
  {
+  "nombre": "SEI Investments",
+  "ticker": "NASDAQ:SEIC",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Semtech",
   "ticker": "NASDAQ:SMTC",
   "sector": "Semiconductores",
@@ -2543,6 +2639,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Suncor Energy",
+  "ticker": "TSX:SU",
+  "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
   "nombre": "Super Micro Computer",
   "ticker": "NASDAQ:SMCI",
   "sector": "Tecnología",
@@ -2570,6 +2672,12 @@
   "nombre": "Syensqo",
   "ticker": "EURONEXT:SYENS",
   "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
+  "nombre": "Symbotic",
+  "ticker": "NASDAQ:SYM",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -2876,6 +2984,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Vår Energi",
+  "ticker": "OSL:VAR",
+  "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
   "nombre": "W.W. Grainger",
   "ticker": "NYSE:GWW",
   "sector": "Industria, defensa y aeroespacial",
@@ -2944,6 +3058,12 @@
  {
   "nombre": "Zeta Global",
   "ticker": "NYSE:ZETA",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Zoom Communications",
+  "ticker": "NASDAQ:ZM",
   "sector": "Tecnología",
   "en_universo": false
  },

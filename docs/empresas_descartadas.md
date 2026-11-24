@@ -358,3 +358,25 @@ Criterios generales de alta y descarte:
 | WeRide | NASDAQ:WRD | fuera de alcance (Asia) | 22/11/2026 |
 | XPeng | NYSE:XPEV | fuera de alcance (Asia) | 22/11/2026 |
 | BitGo | NYSE:BTGO | cripto | 22/11/2026 |
+| Lazard | NYSE:LAZ | en el límite (4.000–5.000 M) | 24/11/2026 |
+| Moelis & Company | NYSE:MC | en el límite (4.000–5.000 M) | 24/11/2026 |
+| Valvoline | NYSE:VVV | en el límite (4.000–5.000 M) | 24/11/2026 |
+| Kymera Therapeutics | NASDAQ:KYMR | en el límite (4.000–5.000 M) | 24/11/2026 |
+| LondonMetric Property | LSE:LMP | en el límite (4.000–5.000 M) | 24/11/2026 |
+| Cranswick | LSE:CWK | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Drax | LSE:DRX | pequeña de menos de ~5.000 M | 24/11/2026 |
+| BioArctic | OMXSTO:BIOA_B | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Cadeler | NYSE:CDLR | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Arhaus | NASDAQ:ARHS | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Ocular Therapeutix | NASDAQ:OCUL | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Fluence Energy | NASDAQ:FLNC | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Canadian Solar | NASDAQ:CSIQ | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Worldline | EURONEXT:WLN | pequeña de menos de ~5.000 M | 24/11/2026 |
+| Seco | MIL:IOT | microcotizada | 24/11/2026 |
+| Rock Tech Lithium | TSXV:RCK | microcotizada | 24/11/2026 |
+| E3 Lithium | TSXV:ETL | microcotizada | 24/11/2026 |
+| Namib Minerals | NASDAQ:NAMM | microcotizada | 24/11/2026 |
+| Dogwood Therapeutics | NASDAQ:DWTX | microcotizada | 24/11/2026 |
+| Jadestone Energy | LSE:JSE | microcotizada | 24/11/2026 |
+| Arteche | BME:ART | BME Growth | 24/11/2026 |
+| AngloGold Ashanti | NYSE:AU | fuera de alcance (negocio en África) | 24/11/2026 |
