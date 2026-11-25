@@ -449,6 +449,9 @@ aprueban las grandes). Al proponer, el grupo «límite» es 4.000–5.000 M. Lé
   - *PIMCO espera una pausa de la Fed en octubre y una subida de tipos en diciembre* → EE. UU. → **0**
   - *Los mercados prevén que la Fed pause hoy los tipos, aunque descuentan una subida en diciembre* → EE. UU. → **-1**
   - *Endesa convence con sus resultados, pero los analistas ven la valoración exigente* → Empresa · Endesa → **-1**
+  - Solo cuenta si lo que va detrás tiene tono contrario. Un "pero" que **solo matiza** el alcance ("aún no es
+    generalizada", "todavía es pronto") no invierte nada: manda el hecho (25/11/2026).
+    - *El clima empresarial de Alemania mejora: "La recuperación avanza, pero aún no es generalizada"* → DAX → **1**
   - *Santander cae, pero los analistas no dudan…* → Empresa · Santander → **1**
   - *La actividad mundial parece resistir, aunque se aprecia cierta inflexión* → Global · Economía → **-1**
 

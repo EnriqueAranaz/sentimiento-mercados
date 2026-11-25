@@ -380,3 +380,14 @@ Criterios generales de alta y descarte:
 | Jadestone Energy | LSE:JSE | microcotizada | 24/11/2026 |
 | Arteche | BME:ART | BME Growth | 24/11/2026 |
 | AngloGold Ashanti | NYSE:AU | fuera de alcance (negocio en África) | 24/11/2026 |
+| Ambarella | NASDAQ:AMBA | pequeña de menos de ~5.000 M | 25/11/2026 |
+| Terex | NYSE:TEX | pequeña de menos de ~5.000 M | 25/11/2026 |
+| Rémy Cointreau | EURONEXT:RCO | pequeña de menos de ~5.000 M | 25/11/2026 |
+| Kohl's | NYSE:KSS | pequeña de menos de ~5.000 M | 25/11/2026 |
+| Monro | NASDAQ:MNRO | microcotizada | 25/11/2026 |
+| Dakota Gold | AMEX:DC | microcotizada | 25/11/2026 |
+| CaliberCos | NASDAQ:CWD | microcotizada | 25/11/2026 |
+| Z Squared | NASDAQ:ZSQR | microcotizada | 25/11/2026 |
+| Bright Horizon Energy | NYSE:HZN | sin verificar (empresa y tamaño desconocidos) | 25/11/2026 |
+| Standard Nuclear | NYSE:STDN | sin verificar (empresa y tamaño desconocidos) | 25/11/2026 |
+| Globant | NYSE:GLOB | fuera de alcance (negocio en Latam) | 25/11/2026 |

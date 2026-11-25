@@ -18,6 +18,12 @@
   "en_universo": false
  },
  {
+  "nombre": "A2A",
+  "ticker": "MIL:A2A",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
   "nombre": "Abenójar Tungsten",
   "ticker": null,
   "sector": "Materiales, química y minería",
@@ -475,6 +481,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Best Buy",
+  "ticker": "NYSE:BBY",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Betterware de México",
   "ticker": "NASDAQ:BWMX",
   "sector": "Consumo y distribución",
@@ -556,6 +568,18 @@
   "nombre": "Boston Scientific",
   "ticker": "NYSE:BSX",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "BridgeBio Pharma",
+  "ticker": "NASDAQ:BBIO",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "Broadridge Financial Solutions",
+  "ticker": "NYSE:BR",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -766,6 +790,12 @@
   "nombre": "Cloudflare",
   "ticker": "NYSE:NET",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Clínica Baviera",
+  "ticker": "BME:CBAV",
+  "sector": "Salud y farmacia",
   "en_universo": false
  },
  {
@@ -1879,6 +1909,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Lufthansa",
+  "ticker": "XETR:LHA",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Lululemon",
   "ticker": "NASDAQ:LULU",
   "sector": "Lujo, moda y cosmética",
@@ -1972,6 +2008,12 @@
   "nombre": "Match Group",
   "ticker": "NASDAQ:MTCH",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Mattel",
+  "ticker": "NASDAQ:MAT",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {
@@ -2111,6 +2153,12 @@
   "en_universo": false
  },
  {
+  "nombre": "NetApp",
+  "ticker": "NASDAQ:NTAP",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "News Corp",
   "ticker": "NASDAQ:NWSA",
   "sector": "Medios y entretenimiento",
@@ -2168,6 +2216,12 @@
   "nombre": "NuScale Power",
   "ticker": "NYSE:SMR",
   "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "Nutanix",
+  "ticker": "NASDAQ:NTNX",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -2282,6 +2336,12 @@
   "nombre": "Piraeus Bank",
   "ticker": "ATHEX:TPEIR",
   "sector": "Banca",
+  "en_universo": false
+ },
+ {
+  "nombre": "Pirelli",
+  "ticker": "MIL:PIRC",
+  "sector": "Automóvil",
   "en_universo": false
  },
  {
@@ -2921,6 +2981,12 @@
   "nombre": "Valmet",
   "ticker": "OMXHEX:VALMT",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Veeva Systems",
+  "ticker": "NYSE:VEEV",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
