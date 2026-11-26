@@ -357,6 +357,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Autodesk",
+  "ticker": "NASDAQ:ADSK",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "Autoliv",
   "ticker": "NYSE:ALV",
   "sector": "Automóvil",
@@ -913,6 +919,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Curtiss-Wright",
+  "ticker": "NYSE:CW",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "D-Wave Quantum",
   "ticker": "NYSE:QBTS",
   "sector": "Tecnología",
@@ -997,6 +1009,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Dollar Tree",
+  "ticker": "NASDAQ:DLTR",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Donaldson",
   "ticker": "NYSE:DCI",
   "sector": "Industria, defensa y aeroespacial",
@@ -1006,6 +1024,12 @@
   "nombre": "DraftKings",
   "ticker": "NASDAQ:DKNG",
   "sector": "Medios y entretenimiento",
+  "en_universo": false
+ },
+ {
+  "nombre": "DSM-Firmenich",
+  "ticker": "EURONEXT:DSFIR",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -1030,6 +1054,12 @@
   "nombre": "Dutch Bros",
   "ticker": "NYSE:BROS",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "Dycom Industries",
+  "ticker": "NYSE:DY",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
@@ -2059,6 +2089,12 @@
   "en_universo": false
  },
  {
+  "nombre": "MiniMed Group",
+  "ticker": "NASDAQ:MMED",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Miquel y Costas",
   "ticker": "BME:MCM",
   "sector": "Materiales, química y minería",
@@ -2972,6 +3008,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Urban Outfitters",
+  "ticker": "NASDAQ:URBN",
+  "sector": "Lujo, moda y cosmética",
+  "en_universo": false
+ },
+ {
   "nombre": "Vail Resorts",
   "ticker": "NYSE:MTN",
   "sector": "Transporte y turismo",
@@ -3095,6 +3137,18 @@
   "nombre": "Whitbread",
   "ticker": "LSE:WTB",
   "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
+  "nombre": "Williams Companies",
+  "ticker": "NYSE:WMB",
+  "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
+  "nombre": "Workday",
+  "ticker": "NASDAQ:WDAY",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {

@@ -391,3 +391,15 @@ Criterios generales de alta y descarte:
 | Bright Horizon Energy | NYSE:HZN | sin verificar (empresa y tamaño desconocidos) | 25/11/2026 |
 | Standard Nuclear | NYSE:STDN | sin verificar (empresa y tamaño desconocidos) | 25/11/2026 |
 | Globant | NYSE:GLOB | fuera de alcance (negocio en Latam) | 25/11/2026 |
+| Ormat Technologies | NYSE:ORA | en el límite (~5.000 M) | 26/11/2026 |
+| National Vision Holdings | NASDAQ:EYE | pequeña de menos de ~5.000 M | 26/11/2026 |
+| Hill & Smith | LSE:HILS | pequeña de menos de ~5.000 M | 26/11/2026 |
+| Whirlpool | NYSE:WHR | pequeña de menos de ~5.000 M | 26/11/2026 |
+| WebBeds | ASX:WEB | pequeña de menos de ~5.000 M | 26/11/2026 |
+| Adentra | TSX:ADEN | pequeña de menos de ~5.000 M | 26/11/2026 |
+| Array Technologies | NASDAQ:ARRY | pequeña de menos de ~5.000 M | 26/11/2026 |
+| Endava | NYSE:DAVA | microcotizada | 26/11/2026 |
+| XPLR Infrastructure | NYSE:XIFR | microcotizada | 26/11/2026 |
+| Norse Atlantic Airways | OSL:NORSE | microcotizada | 26/11/2026 |
+| Suncrete | NASDAQ:RMIX | microcotizada | 26/11/2026 |
+| Lleida.net | BME:LLN | microcotizada | 26/11/2026 |
