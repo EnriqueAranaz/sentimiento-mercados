@@ -403,3 +403,35 @@ Criterios generales de alta y descarte:
 | Norse Atlantic Airways | OSL:NORSE | microcotizada | 26/11/2026 |
 | Suncrete | NASDAQ:RMIX | microcotizada | 26/11/2026 |
 | Lleida.net | BME:LLN | microcotizada | 26/11/2026 |
+| Allfunds | EURONEXT:ALLFG | en el límite (4.000–5.000 M) | 29/11/2026 |
+| Transocean | NYSE:RIG | en el límite (4.000–5.000 M) | 29/11/2026 |
+| Icahn Enterprises | NASDAQ:IEP | en el límite (4.000–5.000 M) | 29/11/2026 |
+| Cousins Properties | NYSE:CUZ | en el límite (4.000–5.000 M) | 29/11/2026 |
+| MDA Space | TSX:MDA | en el límite (4.000–5.000 M) | 29/11/2026 |
+| Tidewater | NYSE:TDW | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Alarm.com | NASDAQ:ALRM | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Stoke Therapeutics | NASDAQ:STOK | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Immunocore | NASDAQ:IMCR | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Laurentian Bank of Canada | TSX:LB | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Compass Minerals | NYSE:CMP | pequeña de menos de ~5.000 M | 29/11/2026 |
+| PennyMac Mortgage Investment Trust | NYSE:PMT | pequeña de menos de ~5.000 M | 29/11/2026 |
+| BJ's Restaurants | NASDAQ:BJRI | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Universal Insurance Holdings | NYSE:UVE | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Lumibird | EURONEXT:LBIRD | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Nektar Therapeutics | NASDAQ:NKTR | pequeña de menos de ~5.000 M | 29/11/2026 |
+| AXT | NASDAQ:AXTI | pequeña de menos de ~5.000 M | 29/11/2026 |
+| York Space Systems | NYSE:YSS | pequeña de menos de ~5.000 M | 29/11/2026 |
+| Redwood Trust | NYSE:RWT | microcotizada | 29/11/2026 |
+| Destiny Tech100 | NYSE:DXYZ | microcotizada | 29/11/2026 |
+| Devonian Health Group | TSXV:GSD | microcotizada | 29/11/2026 |
+| Flyte Aviation | AMEX:VJET | microcotizada | 29/11/2026 |
+| HeartSciences | NASDAQ:HSCS | microcotizada | 29/11/2026 |
+| American Atomics | CSE:NUKE | microcotizada | 29/11/2026 |
+| Silver Viper Minerals | TSXV:VIPR | microcotizada | 29/11/2026 |
+| Naploy | OTC:NPLY | microcotizada | 29/11/2026 |
+| QHSLab | OTC:USAQ | microcotizada | 29/11/2026 |
+| Desarrollos Especiales de Sistemas de Anclaje (Desa) | BME:DESA | microcotizada | 29/11/2026 |
+| General de Alquiler de Maquinaria (GAM) | BME:GAM | microcotizada | 29/11/2026 |
+| Urbar Ingenieros | BME:URB | microcotizada | 29/11/2026 |
+| Scottish Mortgage Investment Trust | LSE:SMT | fondo cotizado (no es empresa) | 29/11/2026 |
+| SemiLEDs | NASDAQ:LEDS | fuera de alcance (Asia) | 29/11/2026 |

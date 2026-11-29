@@ -228,6 +228,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Altria",
+  "ticker": "NYSE:MO",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Amper",
   "ticker": "BME:AMP",
   "sector": "Telecomunicaciones",
@@ -493,6 +499,12 @@
   "en_universo": false
  },
  {
+  "nombre": "BETA Technologies",
+  "ticker": "NYSE:BETA",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Betterware de México",
   "ticker": "NASDAQ:BWMX",
   "sector": "Consumo y distribución",
@@ -589,6 +601,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Brown-Forman",
+  "ticker": "NYSE:BF.B",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "BT Group",
   "ticker": "LSE:BT.A",
   "sector": "Telecomunicaciones",
@@ -676,6 +694,12 @@
   "nombre": "CAVA Group",
   "ticker": "NYSE:CAVA",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "Celestica",
+  "ticker": "NYSE:CLS",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -1312,6 +1336,12 @@
   "nombre": "Fincantieri",
   "ticker": "MIL:FCT",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "First Citizens BancShares",
+  "ticker": "NASDAQ:FCNCA",
+  "sector": "Banca",
   "en_universo": false
  },
  {
@@ -2291,6 +2321,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Omega Healthcare Investors",
+  "ticker": "NYSE:OHI",
+  "sector": "Inmobiliario",
+  "en_universo": false
+ },
+ {
   "nombre": "On Holding",
   "ticker": "NYSE:ONON",
   "sector": "Lujo, moda y cosmética",
@@ -2540,6 +2576,12 @@
   "nombre": "Rightmove",
   "ticker": "LSE:RMV",
   "sector": "Medios y entretenimiento",
+  "en_universo": false
+ },
+ {
+  "nombre": "Rithm Capital",
+  "ticker": "NYSE:RITM",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -3089,6 +3131,12 @@
   "nombre": "Vodafone",
   "ticker": "LSE:VOD",
   "sector": "Telecomunicaciones",
+  "en_universo": false
+ },
+ {
+  "nombre": "Vulcan Materials",
+  "ticker": "NYSE:VMC",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
