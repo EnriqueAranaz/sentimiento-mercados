@@ -517,6 +517,9 @@ aprueban las grandes). Al proponer, el grupo «límite» es 4.000–5.000 M. Lé
     intensificador claro ("espaldarazo", "apuesta fuerte", "dispara su objetivo", "recorta con fuerza"). Con una sola
     señal y sin intensificador, sigue en ±1.
     - *Espaldarazo de Bankinter a Santander y BBVA: eleva el precio objetivo y reitera 'comprar'* → Santander → **2** · BBVA → **2**
+  - **Recomendación y objetivo sin cambios** (30/11/2026): si el analista mantiene la recomendación **y** el precio
+    objetivo, el valor es **0**, sea cual sea la recomendación (comprar, neutral o vender). Reiterar no es noticia.
+    - *Needham mantiene a Microchip Technology en «compra» y su precio objetivo en $85* → Empresa · Microchip → **0**
   - **Revisión casi nula** (19/11/2026): si el precio objetivo se revisa menos de un 1 % (en cualquier sentido),
     cuenta como "mantiene": **0**, salvo que la recomendación cambie.
     - *B of A Securities mantiene a Progressive en «compra» y recorta su precio objetivo de $262 a $261* → Empresa · Progressive → **0**
