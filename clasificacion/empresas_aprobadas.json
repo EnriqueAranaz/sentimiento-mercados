@@ -102,6 +102,12 @@
   "nota": "Pendiente de exclusión (opa de Neinor, 30/10/2026): cuando deje de cotizar, pasarla a descartadas."
  },
  {
+  "nombre": "Aegon",
+  "ticker": "EURONEXT:AGN",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "AerCap",
   "ticker": "NYSE:AER",
   "sector": "Transporte y turismo",
@@ -250,6 +256,12 @@
   "ticker": "NASDAQ:ADI",
   "sector": "Semiconductores",
   "en_universo": false
+ },
+ {
+  "nombre": "Anglo American",
+  "ticker": "LSE:AAL",
+  "sector": "Materiales, química y minería",
+  "en_universo": true
  },
  {
   "nombre": "Anixa Biosciences",
@@ -667,6 +679,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Camden Property Trust",
+  "ticker": "NYSE:CPT",
+  "sector": "Inmobiliario",
+  "en_universo": false
+ },
+ {
   "nombre": "Cameco",
   "ticker": "TSX:CCO",
   "sector": "Materiales, química y minería",
@@ -988,6 +1006,12 @@
   "nombre": "DCC",
   "ticker": "LSE:DCC",
   "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
+  "nombre": "Deere",
+  "ticker": "NYSE:DE",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -1447,9 +1471,21 @@
   "en_universo": false
  },
  {
+  "nombre": "GE HealthCare",
+  "ticker": "NASDAQ:GEHC",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "GeneDx",
   "ticker": "NASDAQ:WGS",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "General Mills",
+  "ticker": "NYSE:GIS",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {
@@ -2119,6 +2155,18 @@
   "en_universo": false
  },
  {
+  "nombre": "Microchip Technology",
+  "ticker": "NASDAQ:MCHP",
+  "sector": "Semiconductores",
+  "en_universo": false
+ },
+ {
+  "nombre": "Mid-America Apartment Communities",
+  "ticker": "NYSE:MAA",
+  "sector": "Inmobiliario",
+  "en_universo": false
+ },
+ {
   "nombre": "MiniMed Group",
   "ticker": "NASDAQ:MMED",
   "sector": "Salud y farmacia",
@@ -2198,6 +2246,12 @@
   "nombre": "Natera",
   "ticker": "NASDAQ:NTRA",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "NatWest Group",
+  "ticker": "LSE:NWG",
+  "sector": "Banca",
   "en_universo": false
  },
  {
@@ -2753,6 +2807,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Standard Life",
+  "ticker": "LSE:SDLF",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Starbucks",
   "ticker": "NASDAQ:SBUX",
   "sector": "Consumo y distribución",
@@ -3011,6 +3071,12 @@
   "nombre": "UFP Industries",
   "ticker": "NASDAQ:UFPI",
   "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
+  "nombre": "Ulta Beauty",
+  "ticker": "NASDAQ:ULTA",
+  "sector": "Lujo, moda y cosmética",
   "en_universo": false
  },
  {

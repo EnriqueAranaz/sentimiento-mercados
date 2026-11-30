@@ -435,3 +435,24 @@ Criterios generales de alta y descarte:
 | Urbar Ingenieros | BME:URB | microcotizada | 29/11/2026 |
 | Scottish Mortgage Investment Trust | LSE:SMT | fondo cotizado (no es empresa) | 29/11/2026 |
 | SemiLEDs | NASDAQ:LEDS | fuera de alcance (Asia) | 29/11/2026 |
+| Clariant | SIX:CLN | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Academy Sports and Outdoors | NASDAQ:ASO | pequeña de menos de ~5.000 M | 30/11/2026 |
+| VusionGroup | EURONEXT:VU | pequeña de menos de ~5.000 M | 30/11/2026 |
+| GEO Group | NYSE:GEO | pequeña de menos de ~5.000 M | 30/11/2026 |
+| RXO | NYSE:RXO | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Derwent London | LSE:DLN | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Ermenegildo Zegna | NYSE:ZGN | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Landis+Gyr | SIX:LAND | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Minerals Technologies | NYSE:MTX | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Biotest | XETR:BIO | pequeña de menos de ~5.000 M | 30/11/2026 |
+| FirstGroup | LSE:FGP | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Phathom Pharmaceuticals | NASDAQ:PHAT | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Andersen Group | NYSE:ANDG | pequeña de menos de ~5.000 M | 30/11/2026 |
+| Lindian Resources | ASX:LIN | microcotizada | 30/11/2026 |
+| DBV Technologies | EURONEXT:DBV | microcotizada | 30/11/2026 |
+| FTAI Infrastructure | NASDAQ:FIP | microcotizada | 30/11/2026 |
+| Movado Group | NYSE:MOV | microcotizada | 30/11/2026 |
+| Protara Therapeutics | NASDAQ:TARA | microcotizada | 30/11/2026 |
+| Hudson Pacific Properties | NYSE:HPP | microcotizada | 30/11/2026 |
+| Tactile Systems Technology | NASDAQ:TCMD | microcotizada | 30/11/2026 |
+| Silicius | BME:SCIO | microcotizada | 30/11/2026 |
