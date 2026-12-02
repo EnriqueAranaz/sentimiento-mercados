@@ -417,6 +417,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Aéroports de Paris",
+  "ticker": "EURONEXT:ADP",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Babcock International",
   "ticker": "LSE:BAB",
   "sector": "Industria, defensa y aeroespacial",
@@ -937,6 +943,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Credo Technology",
+  "ticker": "NASDAQ:CRDO",
+  "sector": "Semiconductores",
+  "en_universo": false
+ },
+ {
   "nombre": "CrowdStrike",
   "ticker": "NASDAQ:CRWD",
   "sector": "Tecnología",
@@ -1102,6 +1114,12 @@
   "nombre": "Dutch Bros",
   "ticker": "NYSE:BROS",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "DWS Group",
+  "ticker": "XETR:DWS",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -1375,6 +1393,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Fluor",
+  "ticker": "NYSE:FLR",
+  "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
   "nombre": "Flutter Entertainment",
   "ticker": "NYSE:FLUT",
   "sector": "Medios y entretenimiento",
@@ -1498,6 +1522,12 @@
   "nombre": "Getinge",
   "ticker": "OMXSTO:GETI_B",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "GitLab",
+  "ticker": "NASDAQ:GTLB",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -1684,6 +1714,12 @@
   "nombre": "Imperial Brands",
   "ticker": "LSE:IMB",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "Indexa Capital",
+  "ticker": "BME:IDX",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -2219,6 +2255,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Moody's",
+  "ticker": "NYSE:MCO",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Mosaic",
   "ticker": "NYSE:MOS",
   "sector": "Materiales, química y minería",
@@ -2279,6 +2321,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Netskope",
+  "ticker": "NASDAQ:NTSK",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "News Corp",
   "ticker": "NASDAQ:NWSA",
   "sector": "Medios y entretenimiento",
@@ -2324,6 +2372,12 @@
   "nombre": "NN Group",
   "ticker": "EURONEXT:NN",
   "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Northern Star Resources",
+  "ticker": "ASX:NST",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -2699,6 +2753,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Santos",
+  "ticker": "ASX:STO",
+  "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
   "nombre": "Schroders",
   "ticker": "LSE:SDR",
   "sector": "Seguros y servicios financieros",
@@ -2750,6 +2810,12 @@
   "nombre": "Skanska",
   "ticker": "OMXSTO:SKA_B",
   "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
+  "nombre": "SKF",
+  "ticker": "OMXSTO:SKF_B",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -2994,6 +3060,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Timken",
+  "ticker": "NYSE:TKR",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "TJX",
   "ticker": "NYSE:TJX",
   "sector": "Lujo, moda y cosmética",
@@ -3026,6 +3098,12 @@
   "alias": [
    "Toyota Motor"
   ]
+ },
+ {
+  "nombre": "Tradeweb Markets",
+  "ticker": "NASDAQ:TW",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
  },
  {
   "nombre": "Traton",
@@ -3218,6 +3296,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Wayfair",
+  "ticker": "NYSE:W",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Webull",
   "ticker": "NASDAQ:BULL",
   "sector": "Seguros y servicios financieros",
@@ -3257,6 +3341,12 @@
   "nombre": "Williams Companies",
   "ticker": "NYSE:WMB",
   "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
+  "nombre": "Williams-Sonoma",
+  "ticker": "NYSE:WSM",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {

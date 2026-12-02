@@ -456,3 +456,22 @@ Criterios generales de alta y descarte:
 | Hudson Pacific Properties | NYSE:HPP | microcotizada | 30/11/2026 |
 | Tactile Systems Technology | NASDAQ:TCMD | microcotizada | 30/11/2026 |
 | Silicius | BME:SCIO | microcotizada | 30/11/2026 |
+| Crocs | NASDAQ:CROX | en el límite (4.000–5.000 M) | 02/12/2026 |
+| NEPI Rockcastle | JSE:NRP | en el límite (4.000–5.000 M) | 02/12/2026 |
+| IPG Photonics | NASDAQ:IPGP | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Solvay | EURONEXT:SOLB | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Asana | NYSE:ASAN | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Grindr | NYSE:GRND | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Forvia | EURONEXT:FRVIA | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Quantum Computing Inc. | NASDAQ:QUBT | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Nano Nuclear Energy | NASDAQ:NNE | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Chemung Financial | NASDAQ:CHMG | pequeña de menos de ~5.000 M | 02/12/2026 |
+| Cerence | NASDAQ:CRNC | microcotizada | 02/12/2026 |
+| Orrön Energy | OMXSTO:ORRON | microcotizada | 02/12/2026 |
+| SciBase | OMXSTO:SCIB | microcotizada | 02/12/2026 |
+| Northwest Biotherapeutics | OTC:NWBO | microcotizada | 02/12/2026 |
+| Portsmouth Square | OTC:PRSI | microcotizada | 02/12/2026 |
+| InterGroup | NASDAQ:INTG | microcotizada | 02/12/2026 |
+| Corporación América Airports | NYSE:CAAP | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
+| VinFast | NASDAQ:VFS | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
+| Nscale | NYSE:NSCL | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
