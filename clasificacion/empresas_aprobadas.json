@@ -186,6 +186,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Alcoa",
+  "ticker": "NYSE:AA",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "Alcon",
   "ticker": "SIX:ALC",
   "sector": "Salud y farmacia",
@@ -237,6 +243,12 @@
   "nombre": "Altria",
   "ticker": "NYSE:MO",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "AMETEK",
+  "ticker": "NYSE:AME",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -312,6 +324,18 @@
   "en_universo": false
  },
  {
+  "nombre": "Ares Management",
+  "ticker": "NYSE:ARES",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "argenx",
+  "ticker": "NASDAQ:ARGX",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Arista Networks",
   "ticker": "NYSE:ANET",
   "sector": "Tecnología",
@@ -366,6 +390,12 @@
   "nombre": "AtkinsRéalis",
   "ticker": "TSX:ATRL",
   "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
+  "nombre": "Atmos Energy",
+  "ticker": "NYSE:ATO",
+  "sector": "Eléctricas, renovables y redes",
   "en_universo": false
  },
  {
@@ -547,6 +577,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Bio-Techne",
+  "ticker": "NASDAQ:TECH",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Biogen",
   "ticker": "NASDAQ:BIIB",
   "sector": "Salud y farmacia",
@@ -715,6 +751,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Carnival",
+  "ticker": "NYSE:CCL",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "CAVA Group",
   "ticker": "NYSE:CAVA",
   "sector": "Consumo y distribución",
@@ -736,6 +778,12 @@
   "nombre": "Cenovus Energy",
   "ticker": "TSX:CVE",
   "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
+  "nombre": "CenterPoint Energy",
+  "ticker": "NYSE:CNP",
+  "sector": "Eléctricas, renovables y redes",
   "en_universo": false
  },
  {
@@ -775,6 +823,12 @@
   "nombre": "Chime Financial",
   "ticker": "NASDAQ:CHYM",
   "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Chord Energy",
+  "ticker": "NASDAQ:CHRD",
+  "sector": "Petróleo y gas",
   "en_universo": false
  },
  {
@@ -925,6 +979,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Core & Main",
+  "ticker": "NYSE:CNM",
+  "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
   "nombre": "Corning",
   "ticker": "NYSE:GLW",
   "sector": "Tecnología",
@@ -1035,6 +1095,12 @@
  {
   "nombre": "Dell Technologies",
   "ticker": "NYSE:DELL",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Descartes Systems Group",
+  "ticker": "TSX:DSG",
   "sector": "Tecnología",
   "en_universo": false
  },
@@ -1387,9 +1453,21 @@
   "en_universo": false
  },
  {
+  "nombre": "Five Below",
+  "ticker": "NASDAQ:FIVE",
+  "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
   "nombre": "Flex",
   "ticker": "NASDAQ:FLEX",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Flowserve",
+  "ticker": "NYSE:FLS",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -1471,6 +1549,18 @@
   "en_universo": false
  },
  {
+  "nombre": "FTI Consulting",
+  "ticker": "NYSE:FCN",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Galderma",
+  "ticker": "SIX:GALD",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "Gaming and Leisure Properties",
   "ticker": "NASDAQ:GLPI",
   "sector": "Inmobiliario",
@@ -1498,6 +1588,18 @@
   "nombre": "GE HealthCare",
   "ticker": "NASDAQ:GEHC",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "GE Vernova",
+  "ticker": "NYSE:GEV",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "Gen Digital",
+  "ticker": "NASDAQ:GEN",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -1543,6 +1645,12 @@
   "en_universo": false
  },
  {
+  "nombre": "GoDaddy",
+  "ticker": "NYSE:GDDY",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "Goodman Group",
   "ticker": "ASX:GMG",
   "sector": "Inmobiliario",
@@ -1564,6 +1672,12 @@
   "nombre": "Grupo Empresarial San José",
   "ticker": "BME:GSJ",
   "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
+  "nombre": "Guidewire Software",
+  "ticker": "NYSE:GWRE",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -1654,6 +1768,12 @@
   "nombre": "Hochtief",
   "ticker": "XETR:HOT",
   "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
+  "nombre": "Hormel Foods",
+  "ticker": "NYSE:HRL",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {
@@ -1825,6 +1945,12 @@
   "en_universo": false
  },
  {
+  "nombre": "IQVIA",
+  "ticker": "NYSE:IQV",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
   "nombre": "IREN",
   "ticker": "NASDAQ:IREN",
   "sector": "Tecnología",
@@ -1897,6 +2023,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Kirby",
+  "ticker": "NYSE:KEX",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Kite Realty Group",
   "ticker": "NYSE:KRG",
   "sector": "Inmobiliario",
@@ -1936,6 +2068,12 @@
   "nombre": "Kratos Defense",
   "ticker": "NASDAQ:KTOS",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Kroger",
+  "ticker": "NYSE:KR",
+  "sector": "Consumo y distribución",
   "en_universo": false
  },
  {
@@ -2333,6 +2471,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Nexi",
+  "ticker": "MIL:NEXI",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Next",
   "ticker": "LSE:NXT",
   "sector": "Consumo y distribución",
@@ -2355,6 +2499,18 @@
   "ticker": "BME:NXT",
   "sector": "Lujo, moda y cosmética",
   "en_universo": false
+ },
+ {
+  "nombre": "Nextpower",
+  "ticker": "NASDAQ:NXT",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "Nike",
+  "ticker": "NYSE:NKE",
+  "sector": "Lujo, moda y cosmética",
+  "en_universo": true
  },
  {
   "nombre": "NiSource",
@@ -2426,6 +2582,12 @@
   "nombre": "Oklo",
   "ticker": "NYSE:OKLO",
   "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "Okta",
+  "ticker": "NASDAQ:OKTA",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -2630,6 +2792,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Ralph Lauren",
+  "ticker": "NYSE:RL",
+  "sector": "Lujo, moda y cosmética",
+  "en_universo": false
+ },
+ {
   "nombre": "Range Resources",
   "ticker": "NYSE:RRC",
   "sector": "Petróleo y gas",
@@ -2705,6 +2873,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Rocket Companies",
+  "ticker": "NYSE:RKT",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Rocket Lab",
   "ticker": "NASDAQ:RKLB",
   "sector": "Industria, defensa y aeroespacial",
@@ -2714,6 +2888,12 @@
   "nombre": "Rockwell Automation",
   "ticker": "NYSE:ROK",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Roivant Sciences",
+  "ticker": "NASDAQ:ROIV",
+  "sector": "Salud y farmacia",
   "en_universo": false
  },
  {
@@ -2795,6 +2975,12 @@
   "en_universo": false
  },
  {
+  "nombre": "SentinelOne",
+  "ticker": "NYSE:S",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "Shopify",
   "ticker": "NASDAQ:SHOP",
   "sector": "Tecnología",
@@ -2861,6 +3047,12 @@
   "en_universo": false
  },
  {
+  "nombre": "SPX Technologies",
+  "ticker": "NYSE:SPXC",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "SSE",
   "ticker": "LSE:SSE",
   "sector": "Eléctricas, renovables y redes",
@@ -2882,6 +3074,12 @@
   "nombre": "Starbucks",
   "ticker": "NASDAQ:SBUX",
   "sector": "Consumo y distribución",
+  "en_universo": false
+ },
+ {
+  "nombre": "STMicroelectronics",
+  "ticker": "EURONEXT:STMPA",
+  "sector": "Semiconductores",
   "en_universo": false
  },
  {
@@ -3042,6 +3240,18 @@
   "en_universo": false
  },
  {
+  "nombre": "The Cooper Companies",
+  "ticker": "NASDAQ:COO",
+  "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "The New York Times",
+  "ticker": "NYSE:NYT",
+  "sector": "Medios y entretenimiento",
+  "en_universo": false
+ },
+ {
   "nombre": "The Trade Desk",
   "ticker": "NASDAQ:TTD",
   "sector": "Tecnología",
@@ -3100,6 +3310,12 @@
   ]
  },
  {
+  "nombre": "TPG",
+  "ticker": "NASDAQ:TPG",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Tradeweb Markets",
   "ticker": "NASDAQ:TW",
   "sector": "Seguros y servicios financieros",
@@ -3109,6 +3325,13 @@
   "nombre": "Traton",
   "ticker": "XETR:8TRA",
   "sector": "Automóvil",
+  "en_universo": false
+ },
+ {
+  "nombre": "TSK",
+  "alias": ["TSK Electrónica y Electricidad"],
+  "ticker": "BME:TSK",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
@@ -3149,6 +3372,12 @@
   "nombre": "UFP Industries",
   "ticker": "NASDAQ:UFPI",
   "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
+  "nombre": "UiPath",
+  "ticker": "NYSE:PATH",
+  "sector": "Tecnología",
   "en_universo": false
  },
  {
@@ -3350,9 +3579,21 @@
   "en_universo": false
  },
  {
+  "nombre": "Wise",
+  "ticker": "LSE:WISE",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Workday",
   "ticker": "NASDAQ:WDAY",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Wyndham Hotels & Resorts",
+  "ticker": "NYSE:WH",
+  "sector": "Transporte y turismo",
   "en_universo": false
  },
  {

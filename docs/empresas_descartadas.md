@@ -475,3 +475,47 @@ Criterios generales de alta y descarte:
 | Corporación América Airports | NYSE:CAAP | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
 | VinFast | NASDAQ:VFS | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
 | Nscale | NYSE:NSCL | fuera de alcance (Latam, Asia o sin verificar) | 02/12/2026 |
+| Archer Aviation | NYSE:ACHR | en el límite (4.000–5.000 M) | 05/12/2026 |
+| BGC Group | NASDAQ:BGC | en el límite (4.000–5.000 M) | 05/12/2026 |
+| British Land | LSE:BLND | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Enpro | NYSE:NPO | en el límite (4.000–5.000 M) | 05/12/2026 |
+| ESCO Technologies | NYSE:ESE | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Lucid Group | NASDAQ:LCID | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Matson | NYSE:MATX | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Mirion Technologies | NYSE:MIR | en el límite (4.000–5.000 M) | 05/12/2026 |
+| ONE Gas | NYSE:OGS | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Protagonist Therapeutics | NASDAQ:PTGX | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Remitly Global | NASDAQ:RELY | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Sabra Health Care REIT | NASDAQ:SBRA | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Science Applications International (SAIC) | NASDAQ:SAIC | en el límite (4.000–5.000 M) | 05/12/2026 |
+| Sotera Health | NASDAQ:SHC | en el límite (4.000–5.000 M) | 05/12/2026 |
+| American Eagle Outfitters | NYSE:AEO | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Blue Bird | NASDAQ:BLBD | pequeña de menos de ~5.000 M | 05/12/2026 |
+| C3.ai | NYSE:AI | pequeña de menos de ~5.000 M | 05/12/2026 |
+| H.B. Fuller | NYSE:FUL | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Harmony Biosciences | NASDAQ:HRMY | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Helios Technologies | NYSE:HLIO | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Malibu Boats | NASDAQ:MBUU | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Northwest Natural Holding | NYSE:NWN | pequeña de menos de ~5.000 M | 05/12/2026 |
+| PagerDuty | NYSE:PD | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Red Violet | NASDAQ:RDVT | pequeña de menos de ~5.000 M | 05/12/2026 |
+| SEALSQ | NASDAQ:LAES | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Sinclair | NASDAQ:SBGI | pequeña de menos de ~5.000 M | 05/12/2026 |
+| SolarEdge Technologies | NASDAQ:SEDG | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Victoria's Secret | NYSE:VSCO | pequeña de menos de ~5.000 M | 05/12/2026 |
+| W.A.G Payment Solutions (Eurowag) | LSE:WPS | pequeña de menos de ~5.000 M | 05/12/2026 |
+| Wealthfront | NASDAQ:WLTH | pequeña de menos de ~5.000 M | 05/12/2026 |
+| ChargePoint | NYSE:CHPT | microcotizada | 05/12/2026 |
+| Genesco | NYSE:GCO | microcotizada | 05/12/2026 |
+| Lakewood-Amedex Biotherapeutics | NASDAQ:LABT | microcotizada | 05/12/2026 |
+| Molecular Partners | SIX:MOLN | microcotizada | 05/12/2026 |
+| NWPX Infrastructure | NASDAQ:NWPX | microcotizada | 05/12/2026 |
+| Orion Group Holdings | NYSE:ORN | microcotizada | 05/12/2026 |
+| Saker Aviation Services | OTC:SKAS | microcotizada | 05/12/2026 |
+| Sky Harbour Group | NYSE:SKYH | microcotizada | 05/12/2026 |
+| Torrid | NYSE:CURV | microcotizada | 05/12/2026 |
+| Southern Copper | NYSE:SCCO | fuera de alcance (Latam / Asia) | 05/12/2026 |
+| Leo International Precision Health | XETR:LEOW | fuera de alcance (Latam / Asia) | 05/12/2026 |
+| Hut 8 | NASDAQ:HUT | cripto (minera de bitcoin) | 05/12/2026 |
+| TeraWulf | NASDAQ:WULF | cripto (minera de bitcoin) | 05/12/2026 |
+| TSK Electrónica y Electricidad | — | duplicado de TSK (BME:TSK) | 05/12/2026 |
