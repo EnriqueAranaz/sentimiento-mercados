@@ -299,6 +299,13 @@ Portugal, Alemania…), Reino Unido, Canadá, Japón, Corea, China, Australia y 
 economía o de su bolsa en conjunto.
 - *Los coches eléctricos se disparan más del 70% en Europa y suponen casi un tercio del mercado* → Sector · Automóvil · Automóvil → **2**
 - *La compraventa de vivienda sube un 3,4% en agosto, con su mejor cifra en este mes desde 2024* → Sector · Inmobiliario · Inmobiliario → **1** (no Ibex 35)
+- **Medidas que benefician a sectores concretos (08/12/2026).** Si una reforma, plan o ley beneficia o perjudica
+  directamente a unos sectores, se anotan esos sectores y no el Mercado del país. **La puntuación nunca se reparte
+  entre sectores:** cada sector afectado lleva el valor completo. "Histórica" (o equivalente: masiva, sin precedentes)
+  aplicado a la medida implica intensidad máxima → **±2** en cada sector implicado.
+  - *Trump promulga una histórica reforma energética para desbloquear 1,5 billones en infraestructuras y acelerar
+    permisos* → Sector · Eléctricas, renovables y redes → **2** · Sector · Construcción e infraestructuras → **2**
+    (sin EE. UU.)
 
 **i) El titular manda en el tono.** El resumen solo sirve para identificar objetos, nunca para fijar el valor.
 - *Bankinter eleva su beneficio un 11%, hasta los 901 millones* → Empresa · Bankinter · Banca → **1** (aunque el resumen diga que cae en bolsa)

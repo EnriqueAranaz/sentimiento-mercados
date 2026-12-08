@@ -519,3 +519,23 @@ Criterios generales de alta y descarte:
 | Hut 8 | NASDAQ:HUT | cripto (minera de bitcoin) | 05/12/2026 |
 | TeraWulf | NASDAQ:WULF | cripto (minera de bitcoin) | 05/12/2026 |
 | TSK Electrónica y Electricidad | — | duplicado de TSK (BME:TSK) | 05/12/2026 |
+| New Jersey Resources | NYSE:NJR | en el límite (4.000–5.000 M); umbral ~5.000 M | 08/12/2026 |
+| Spire | NYSE:SR | en el límite (4.000–5.000 M); umbral ~5.000 M | 08/12/2026 |
+| SL Green Realty | NYSE:SLG | en el límite (4.000–5.000 M); umbral ~5.000 M | 08/12/2026 |
+| Brighthouse Financial | NASDAQ:BHF | pequeña de menos de ~5.000 M | 08/12/2026 |
+| DXC Technology | NYSE:DXC | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Tutor Perini | NYSE:TPC | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Vera Therapeutics | NASDAQ:VERA | pequeña de menos de ~5.000 M | 08/12/2026 |
+| QuidelOrtho | NASDAQ:QDEL | pequeña de menos de ~5.000 M | 08/12/2026 |
+| BKV | NYSE:BKV | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Camping World | NYSE:CWH | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Rapid7 | NASDAQ:RPD | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Moonpig Group | LSE:MOON | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Verastem Oncology | NASDAQ:VSTM | pequeña de menos de ~5.000 M | 08/12/2026 |
+| Lucara Diamond | TSX:LUC | microcotizada | 08/12/2026 |
+| Solidion Technology | NASDAQ:STI | microcotizada | 08/12/2026 |
+| SomnoMed | ASX:SOM | microcotizada | 08/12/2026 |
+| Cibus | NASDAQ:CBUS | microcotizada | 08/12/2026 |
+| GenSight Biologics | EURONEXT:SIGHT | microcotizada | 08/12/2026 |
+| Biomolecular Life Holdings | OTC:BIOM | microcotizada | 08/12/2026 |
+| tk accelis | XETR:TKCC | sin verificar (¿escisión de thyssenkrupp?); tamaño desconocido | 08/12/2026 |

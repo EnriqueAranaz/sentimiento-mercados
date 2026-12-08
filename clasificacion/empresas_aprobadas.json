@@ -114,6 +114,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Aflac",
+  "ticker": "NYSE:AFL",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "AGCO",
   "ticker": "NYSE:AGCO",
   "sector": "Industria, defensa y aeroespacial",
@@ -147,6 +153,12 @@
   "nombre": "Air Canada",
   "ticker": "TSX:AC",
   "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
+  "nombre": "Air Products",
+  "ticker": "NYSE:APD",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -628,6 +640,12 @@
   "nombre": "BNY Mellon",
   "ticker": "NYSE:BK",
   "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Boliden",
+  "ticker": "OMXSTO:BOL",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -1453,6 +1471,12 @@
   "en_universo": false
  },
  {
+  "nombre": "First Quantum Minerals",
+  "ticker": "TSX:FM",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "Five Below",
   "ticker": "NASDAQ:FIVE",
   "sector": "Consumo y distribución",
@@ -1624,6 +1648,12 @@
   "nombre": "Getinge",
   "ticker": "OMXSTO:GETI_B",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "Getlink",
+  "ticker": "EURONEXT:GET",
+  "sector": "Transporte y turismo",
   "en_universo": false
  },
  {
@@ -2927,6 +2957,12 @@
   "en_universo": false
  },
  {
+  "nombre": "SailPoint",
+  "ticker": "NASDAQ:SAIL",
+  "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
   "nombre": "Sandisk",
   "ticker": "NASDAQ:SNDK",
   "sector": "Semiconductores",
@@ -2978,6 +3014,12 @@
   "nombre": "SentinelOne",
   "ticker": "NYSE:S",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Shift4 Payments",
+  "ticker": "NYSE:FOUR",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -3101,6 +3143,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Sun Life Financial",
+  "ticker": "NYSE:SLF",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Suncor Energy",
   "ticker": "TSX:SU",
   "sector": "Petróleo y gas",
@@ -3122,6 +3170,12 @@
   "nombre": "Swedish Orphan Biovitrum",
   "ticker": "OMXSTO:SOBI",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "Swiss Life",
+  "ticker": "SIX:SLHN",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -3322,6 +3376,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Trane Technologies",
+  "ticker": "NYSE:TT",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Traton",
   "ticker": "XETR:8TRA",
   "sector": "Automóvil",
@@ -3329,7 +3389,9 @@
  },
  {
   "nombre": "TSK",
-  "alias": ["TSK Electrónica y Electricidad"],
+  "alias": [
+   "TSK Electrónica y Electricidad"
+  ],
   "ticker": "BME:TSK",
   "sector": "Construcción e infraestructuras",
   "en_universo": false
@@ -3402,6 +3464,12 @@
   "nombre": "United Airlines",
   "ticker": "NASDAQ:UAL",
   "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
+  "nombre": "United Therapeutics",
+  "ticker": "NASDAQ:UTHR",
+  "sector": "Salud y farmacia",
   "en_universo": false
  },
  {
@@ -3546,6 +3614,12 @@
   "nombre": "Western Digital",
   "ticker": "NASDAQ:WDC",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Westlake",
+  "ticker": "NYSE:WLK",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
