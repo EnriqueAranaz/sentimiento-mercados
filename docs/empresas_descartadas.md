@@ -539,3 +539,36 @@ Criterios generales de alta y descarte:
 | GenSight Biologics | EURONEXT:SIGHT | microcotizada | 08/12/2026 |
 | Biomolecular Life Holdings | OTC:BIOM | microcotizada | 08/12/2026 |
 | tk accelis | XETR:TKCC | sin verificar (¿escisión de thyssenkrupp?); tamaño desconocido | 08/12/2026 |
+| TUI | XETR:TUI1 | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| Navan | NASDAQ:NAVN | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| TG Therapeutics | NASDAQ:TGTX | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| RTL Group | XETR:RRTL | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| KB Home | NYSE:KBH | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| Americold Realty Trust | NYSE:COLD | en el límite (4.000–5.000 M); umbral ~5.000 M | 10/12/2026 |
+| Sopra Steria | EURONEXT:SOP | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Scorpio Tankers | NYSE:STNG | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Manchester United | NYSE:MANU | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Pepco Group | GPW:PCO | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Hafnia | OSL:HAFNI | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Jet2 | LSE:JET2 | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Ströer | XETR:SAX | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Balfour Beatty | LSE:BBY | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Mesoblast | ASX:MSB | pequeña de menos de ~5.000 M | 10/12/2026 |
+| ManpowerGroup | NYSE:MAN | pequeña de menos de ~5.000 M | 10/12/2026 |
+| M6 Métropole Télévision | EURONEXT:MMT | pequeña de menos de ~5.000 M | 10/12/2026 |
+| TF1 | EURONEXT:TFI | pequeña de menos de ~5.000 M | 10/12/2026 |
+| WisdomTree | NYSE:WT | pequeña de menos de ~5.000 M | 10/12/2026 |
+| Wave Life Sciences | NASDAQ:WVE | pequeña de menos de ~5.000 M | 10/12/2026 |
+| United Natural Foods | NYSE:UNFI | pequeña de menos de ~5.000 M | 10/12/2026 |
+| G-III Apparel Group | NASDAQ:GIII | pequeña de menos de ~5.000 M | 10/12/2026 |
+| MBX Biosciences | NASDAQ:MBX | pequeña de menos de ~5.000 M | 10/12/2026 |
+| XP Power | LSE:XPP | microcotizada | 10/12/2026 |
+| Korro Bio | NASDAQ:KRRO | microcotizada | 10/12/2026 |
+| Petco Health and Wellness | NASDAQ:WOOF | microcotizada | 10/12/2026 |
+| Inventiva | EURONEXT:IVA | microcotizada | 10/12/2026 |
+| Jack in the Box | NASDAQ:JACK | microcotizada | 10/12/2026 |
+| Powerus | NASDAQ:PUSA | microcotizada | 10/12/2026 |
+| Windward Bio | NASDAQ:WWB | microcotizada | 10/12/2026 |
+| Lycia Therapeutics | NASDAQ:LYCA | microcotizada | 10/12/2026 |
+| X-Energy | NASDAQ:XE | sin verificar (empresa y tamaño) | 10/12/2026 |
+| Vivmark Residential | NYSE:VMRK | sin verificar (empresa y tamaño) | 10/12/2026 |

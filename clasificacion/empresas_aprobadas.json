@@ -114,6 +114,18 @@
   "en_universo": false
  },
  {
+  "nombre": "AeroVironment",
+  "ticker": "NASDAQ:AVAV",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Affiliated Managers Group",
+  "ticker": "NYSE:AMG",
+  "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
   "nombre": "Aflac",
   "ticker": "NYSE:AFL",
   "sector": "Seguros y servicios financieros",
@@ -258,6 +270,12 @@
   "en_universo": false
  },
  {
+  "nombre": "American Homes 4 Rent",
+  "ticker": "NYSE:AMH",
+  "sector": "Inmobiliario",
+  "en_universo": false
+ },
+ {
   "nombre": "AMETEK",
   "ticker": "NYSE:AME",
   "sector": "Industria, defensa y aeroespacial",
@@ -315,6 +333,12 @@
   "nombre": "AppLovin",
   "ticker": "NASDAQ:APP",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "AptarGroup",
+  "ticker": "NYSE:ATR",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -441,6 +465,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Avery Dennison",
+  "ticker": "NYSE:AVY",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "Aviva",
   "ticker": "LSE:AV.",
   "sector": "Seguros y servicios financieros",
@@ -480,6 +510,18 @@
   "nombre": "Baker Hughes",
   "ticker": "NASDAQ:BKR",
   "sector": "Petróleo y gas",
+  "en_universo": false
+ },
+ {
+  "nombre": "Ball Corporation",
+  "ticker": "NYSE:BALL",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
+  "nombre": "Banca Mediolanum",
+  "ticker": "MIL:BMED",
+  "sector": "Seguros y servicios financieros",
   "en_universo": false
  },
  {
@@ -613,6 +655,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Birkenstock",
+  "ticker": "NYSE:BIRK",
+  "sector": "Lujo, moda y cosmética",
+  "en_universo": false
+ },
+ {
   "nombre": "BJ's Wholesale Club",
   "ticker": "NYSE:BJ",
   "sector": "Consumo y distribución",
@@ -649,6 +697,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Booz Allen Hamilton",
+  "ticker": "NYSE:BAH",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Boston Omaha",
   "ticker": "NYSE:BOC",
   "sector": "Medios y entretenimiento",
@@ -661,6 +715,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Bouygues",
+  "ticker": "EURONEXT:EN",
+  "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
   "nombre": "BridgeBio Pharma",
   "ticker": "NASDAQ:BBIO",
   "sector": "Salud y farmacia",
@@ -670,6 +730,18 @@
   "nombre": "Broadridge Financial Solutions",
   "ticker": "NYSE:BR",
   "sector": "Seguros y servicios financieros",
+  "en_universo": false
+ },
+ {
+  "nombre": "Brookfield Infrastructure Partners",
+  "ticker": "NYSE:BIP",
+  "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
+  "nombre": "Brookfield Renewable Partners",
+  "ticker": "NYSE:BEP",
+  "sector": "Eléctricas, renovables y redes",
   "en_universo": false
  },
  {
@@ -955,6 +1027,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Comcast",
+  "ticker": "NASDAQ:CMCSA",
+  "sector": "Telecomunicaciones",
+  "en_universo": false
+ },
+ {
   "nombre": "Commerce Bancshares",
   "ticker": "NASDAQ:CBSH",
   "sector": "Banca",
@@ -1033,6 +1111,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Crown Holdings",
+  "ticker": "NYSE:CCK",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "Crédit Agricole",
   "ticker": "EURONEXT:ACA",
   "sector": "Banca",
@@ -1042,6 +1126,12 @@
   "nombre": "CSX",
   "ticker": "NASDAQ:CSX",
   "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
+  "nombre": "CubeSmart",
+  "ticker": "NYSE:CUBE",
+  "sector": "Inmobiliario",
   "en_universo": false
  },
  {
@@ -1159,9 +1249,21 @@
   "en_universo": false
  },
  {
+  "nombre": "Dominion Energy",
+  "ticker": "NYSE:D",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
   "nombre": "Donaldson",
   "ticker": "NYSE:DCI",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Dow Inc.",
+  "ticker": "NYSE:DOW",
+  "sector": "Materiales, química y minería",
   "en_universo": false
  },
  {
@@ -1222,6 +1324,18 @@
   "nombre": "EchoStar",
   "ticker": "NASDAQ:SATS",
   "sector": "Telecomunicaciones",
+  "en_universo": false
+ },
+ {
+  "nombre": "Ecoener",
+  "ticker": "BME:ENER",
+  "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "Edison International",
+  "ticker": "NYSE:EIX",
+  "sector": "Eléctricas, renovables y redes",
   "en_universo": false
  },
  {
@@ -1639,6 +1753,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Genuine Parts",
+  "ticker": "NYSE:GPC",
+  "sector": "Automóvil",
+  "en_universo": false
+ },
+ {
   "nombre": "Gestamp",
   "ticker": "BME:GEST",
   "sector": "Automóvil",
@@ -1654,6 +1774,12 @@
   "nombre": "Getlink",
   "ticker": "EURONEXT:GET",
   "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
+  "nombre": "GFL Environmental",
+  "ticker": "NYSE:GFL",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -1894,9 +2020,21 @@
   "en_universo": false
  },
  {
+  "nombre": "InPost",
+  "ticker": "EURONEXT:INPST",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Insmed",
   "ticker": "NASDAQ:INSM",
   "sector": "Salud y farmacia",
+  "en_universo": false
+ },
+ {
+  "nombre": "Installed Building Products",
+  "ticker": "NYSE:IBP",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
@@ -2020,6 +2158,12 @@
   "nombre": "Johnson Controls",
   "ticker": "NYSE:JCI",
   "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
+  "nombre": "Jones Lang LaSalle (JLL)",
+  "ticker": "NYSE:JLL",
+  "sector": "Inmobiliario",
   "en_universo": false
  },
  {
@@ -2239,6 +2383,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Lyft",
+  "ticker": "NASDAQ:LYFT",
+  "sector": "Transporte y turismo",
+  "en_universo": false
+ },
+ {
   "nombre": "Línea Directa",
   "ticker": "BME:LDA",
   "sector": "Seguros y servicios financieros",
@@ -2347,6 +2497,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Melrose Industries",
+  "ticker": "LSE:MRO",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Mercury Systems",
   "ticker": "NASDAQ:MRCY",
   "sector": "Industria, defensa y aeroespacial",
@@ -2441,6 +2597,12 @@
   "en_universo": false
  },
  {
+  "nombre": "MP Materials",
+  "ticker": "NYSE:MP",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "MPLX",
   "ticker": "NYSE:MPLX",
   "sector": "Petróleo y gas",
@@ -2501,6 +2663,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Nexans",
+  "ticker": "EURONEXT:NEX",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Nexi",
   "ticker": "MIL:NEXI",
   "sector": "Seguros y servicios financieros",
@@ -2534,6 +2702,12 @@
   "nombre": "Nextpower",
   "ticker": "NASDAQ:NXT",
   "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "NH Hotel Group",
+  "ticker": "BME:NHH",
+  "sector": "Transporte y turismo",
   "en_universo": false
  },
  {
@@ -2651,9 +2825,21 @@
   "en_universo": false
  },
  {
+  "nombre": "Owens Corning",
+  "ticker": "NYSE:OC",
+  "sector": "Construcción e infraestructuras",
+  "en_universo": false
+ },
+ {
   "nombre": "Palo Alto Networks",
   "ticker": "NASDAQ:PANW",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Parsons",
+  "ticker": "NYSE:PSN",
+  "sector": "Industria, defensa y aeroespacial",
   "en_universo": false
  },
  {
@@ -2792,6 +2978,12 @@
   "nombre": "Public Service Enterprise Group",
   "ticker": "NYSE:PEG",
   "sector": "Eléctricas, renovables y redes",
+  "en_universo": false
+ },
+ {
+  "nombre": "PulteGroup",
+  "ticker": "NYSE:PHM",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
@@ -3149,6 +3341,12 @@
   "en_universo": false
  },
  {
+  "nombre": "Sunbelt Rentals Holdings",
+  "ticker": "NYSE:SUNB",
+  "sector": "Industria, defensa y aeroespacial",
+  "en_universo": false
+ },
+ {
   "nombre": "Suncor Energy",
   "ticker": "TSX:SU",
   "sector": "Petróleo y gas",
@@ -3318,6 +3516,12 @@
   "en_universo": false
  },
  {
+  "nombre": "thyssenkrupp",
+  "ticker": "XETR:TKA",
+  "sector": "Materiales, química y minería",
+  "en_universo": false
+ },
+ {
   "nombre": "Tikehau Capital",
   "ticker": "EURONEXT:TKO",
   "sector": "Seguros y servicios financieros",
@@ -3339,6 +3543,12 @@
   "nombre": "Toast",
   "ticker": "NYSE:TOST",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Toll Brothers",
+  "ticker": "NYSE:TOL",
+  "sector": "Construcción e infraestructuras",
   "en_universo": false
  },
  {
@@ -3428,6 +3638,12 @@
   "nombre": "U.S. Bancorp",
   "ticker": "NYSE:USB",
   "sector": "Banca",
+  "en_universo": false
+ },
+ {
+  "nombre": "UDR",
+  "ticker": "NYSE:UDR",
+  "sector": "Inmobiliario",
   "en_universo": false
  },
  {
@@ -3614,6 +3830,12 @@
   "nombre": "Western Digital",
   "ticker": "NASDAQ:WDC",
   "sector": "Tecnología",
+  "en_universo": false
+ },
+ {
+  "nombre": "Western Midstream Partners",
+  "ticker": "NYSE:WES",
+  "sector": "Petróleo y gas",
   "en_universo": false
  },
  {

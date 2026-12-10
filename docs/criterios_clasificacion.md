@@ -244,9 +244,10 @@ una noticia relevante no se anotan. Si la noticia solo trata de no cotizadas: no
 - *Las gasolineras de Moeve amplían el plazo de su programa de descuento* → No relevante · **Empresa no cotizada**
 - *OPay, respaldada por SoftBank, prevé una valoración de hasta 4.400 millones de dólares en su salida a bolsa en EEUU* → No relevante · **Empresa no cotizada**
 
-**e) Divisas.** Una moneda concreta va al **Mercado** de su zona (euro → Europa, dólar → EE. UU., yen → Japón,
-libra → Reino Unido), con el tono sobre esa moneda (se debilita = negativo; se fortalece = positivo).
-Global · Divisas solo cuando el titular habla del mercado de divisas en general.
+**e) Divisas.** *(Sustituida el 05/12/2026; texto actualizado el 10/12/2026.)* Una moneda concreta (euro, dólar,
+yen, libra…) va a **Global · Divisas**, con el tono sobre esa moneda (se debilita = negativo; se fortalece =
+positivo), no al Mercado de su zona. Los ejemplos de abajo con Mercado son anteriores al cambio.
+- *El dólar se fortalece tras la subida de tasas y el tono agresivo de la Fed* → Global · Divisas → **1**
 - *Pistas para invertir ahora con un euro bajo presión* → Relevante · *Mercado* · *Opinión / prensa* · Mercado · Europa → **-1**
 - *Yen se dispara por preocupación por el petróleo, la IA y Francia* → Relevante · *Mercado* · *Mercado* · Mercado · Japón → **2** · Mercado · Francia → **-1** · Sector · Tecnología → **-1**
 
@@ -565,6 +566,15 @@ aprueban las grandes). Al proponer, el grupo «límite» es 4.000–5.000 M. Lé
   (BlackRock con el 1 %): estas no se anotan (contraparte pasiva). Tampoco entran los fondos que arbitran una fusión
   u opa ya anunciada (no es una apuesta por la empresa): **0** (12/11/2026).
   - *Capula, cuarto mayor 'hedge fund' de Europa, se lanza a arbitrar la fusión de Cirsa* → Empresa · Cirsa → **0**
+  - **Cualquier inversor nombrado cuenta como relevante** (10/12/2026). No se juzga si el comprador es grande o
+    pequeño: el inversor que lee el titular no lo sabe y reacciona igual. Que una gestora, un banco o un inversor con
+    nombre compre o suba su participación es **+2**; que venda o la reduzca, **-2**. La excepción de las notificaciones
+    rutinarias de fondos índice (BlackRock, Vanguard al cruzar un umbral) se mantiene.
+    - *¿Nike en oferta? Capital Wealth empieza a comprar tras la caída del 46%* → Empresa · Nike → **2**
+    - *JP Morgan sube hasta el 3,5% su participación en Enagás, en máximos desde febrero* → Empresa · Enagás → **2**
+- **Precio de la luz** (10/12/2026). Que la luz suba favorece al Ibex 35, por el peso de las eléctricas en el índice:
+  subida → Ibex **positivo**; bajada → **negativo**. Con cifra extrema o intensificador, **±2**.
+  - *Los precios de la luz no dan tregua y suben un 186% interanual en noviembre* → Mercado · Ibex 35 → **2**
 - **Posiciones cortas** (18/11/2026). Que los fondos tomen posiciones cortas en una empresa es **-1**; si el titular lo
   presenta como un ataque o con intensificador ("pasan al ataque", "atacan", "acorralan", "se ceban"), **-2**.
   - *Los hedge asoman en Merlin tras un rebote del 4,4% en cinco sesiones* → Empresa · Merlin Properties → **-1**
